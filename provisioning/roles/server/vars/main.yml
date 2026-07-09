@@ -1,0 +1,9 @@
+---
+# Vulnerable bash build the CGI script will run as its interpreter.
+vulnerable_bash_version: "4.3"
+vulnerable_bash_url: "https://ftp.gnu.org/gnu/bash/bash-{{ vulnerable_bash_version }}.tar.gz"
+build_dir: "/usr/src/bash-{{ vulnerable_bash_version }}"
+vulnerable_bash_path: /usr/local/bin/bash-vulnerable
+
+# Flag revealed only via arbitrary command execution through Shellshock.
+flag_content: "WMG{sh3llsh0ck_cve_2014_6271_env_vars_are_scary}"
