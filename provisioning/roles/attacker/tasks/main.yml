@@ -1,8 +1,7 @@
 ---
-# Prepare the Kali attacker workstation for the Shellshock exercise.
+# Kali attacker workstation — no provisioning needed.
+# Kali ships with curl, nmap and related tooling pre-installed.
+# Internet access is unavailable during CyberRangeCZ provisioning.
 
-- name: Ensure curl is installed (present by default on Kali, verified here)
-  ansible.builtin.apt:
-    name: curl
-    state: present
-    update_cache: yes
+- name: Confirm attacker is reachable
+  ansible.builtin.ping:
